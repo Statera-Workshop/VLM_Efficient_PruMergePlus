@@ -1,0 +1,17 @@
+{
+ "name": "vlmtok_prumerge_plus",
+ "group": "P4_VLMTOK",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above 0.6 with fewer visual tokens",
+ "metric": "accuracy (colour presence, 200 yes / no questions)",
+ "value": 0.755,
+ "chance": 0.5,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.013,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 17:51",
+ "notes": "PruMerge+ (Shang et al. 2024): outlier tokens + spatially uniform tokens, 144 in total, then the same merging; visual tokens 576 -> 144 (last layer, mean); unreduced model 0.7850; present 0.710, absent 0.800; parsable replies 200/200; weights llava-hf/llava-1.5-7b-hf; peak VRAM 13.2 GiB; seed 777"
+}
